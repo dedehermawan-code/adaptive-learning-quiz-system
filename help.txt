@@ -1,0 +1,79 @@
+
+CARA BERMAIN:
+1. Pilih 'Mulai Kuis' dari menu utama
+2. Tentukan jumlah soal (5-20)
+3. Pilih mode kuis:
+   - Mode Adaptif: Sistem otomatis sesuaikan kesulitan
+   - Mode Manual: Pilih tingkat kesulitan sendiri
+4. Jawab soal dengan mengetik A/B/C/D
+5. Lihat hasil dan riwayat tersimpan otomatis
+
+MODE ADAPTIF:
+- 3 benar berturut-turut -> Level naik
+- Akurasi rendah (<40%) -> Level turun
+- Soal disesuaikan dengan kemampuan real-time
+- Level: MUDAH -> SEDANG -> SULIT
+
+MODE MANUAL:
+- Pilih sendiri tingkat kesulitan (MUDAH/SEDANG/SULIT)
+- Semua soal sesuai tingkat yang dipilih
+- Cocok untuk latihan fokus di level tertentu
+- Tidak ada perubahan level otomatis
+
+SISTEM POIN:
+- Level MUDAH  : 10 poin per soal
+- Level SEDANG : 20 poin per soal
+- Level SULIT  : 30 poin per soal
+
+RIWAYAT KUIS:
+- Riwayat tersimpan otomatis ke file riwayat.txt
+- Bisa dilihat kembali setelah login lagi
+- Setiap user punya riwayat terpisah
+- Menampilkan 10 riwayat terakhir
+
+KATEGORI SOAL:
+- Matematika: 75 soal (Arithmetic, Algebra, Geometry, Logic)
+- Pengetahuan Umum: 75 soal (Sejarah, Geografi, IPA, Budaya)
+- Total: 150 soal dari file TXT
+
+TIPS:
+- Gunakan Mode Adaptif untuk challenge kemampuan
+- Gunakan Mode Manual untuk latihan fokus
+- Perhatikan penjelasan di setiap jawaban
+- Track progress melalui riwayat kuis
+- Tingkatkan skor dengan konsisten menjawab benar
+
+STRUKTUR FILE:
+- Soal dibaca 100% dari file TXT (tidak hard-coded)
+- Help & Tutorial dibaca dari file help.txt ini
+- Riwayat disimpan ke file riwayat.txt
+- Semua data terpisah dari kode program
+
+UPDATE SOAL:
+- Edit file: data/soal_matematika.txt atau data/soal_pengetahuan_umum.txt
+- Tambah/edit soal sesuai format
+- TIDAK perlu compile ulang program
+- Langsung run dan soal baru muncul
+
+FORMAT SOAL:
+[CATEGORY:MATH atau GENERAL]
+[LEVEL:EASY atau MEDIUM atau HARD]
+[TYPE:arithmetic, algebra, geometry, logic, history, geography, dll]
+QUESTION: Teks soal
+A: Pilihan A
+B: Pilihan B
+C: Pilihan C
+D: Pilihan D
+ANSWER: A atau B atau C atau D
+EXPLANATION: Penjelasan jawaban
+---
+
+TROUBLESHOOTING:
+- File soal tidak ditemukan? Pastikan folder 'data' ada
+- Program error? Check format file soal
+- Riwayat hilang? File riwayat.txt mungkin terhapus
+- Help tidak muncul? File help.txt ini mungkin hilang (akan pakai default)
+
+CONTACT & FEEDBACK:
+Jika ada pertanyaan atau saran, hubungi pengembang.
+Selamat belajar dan semoga sukses!

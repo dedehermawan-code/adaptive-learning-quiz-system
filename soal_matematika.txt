@@ -1,0 +1,825 @@
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:geography]
+QUESTION: Apa ibu kota Indonesia?
+A: Bandung
+B: Jakarta
+C: Surabaya
+D: Medan
+ANSWER: B
+EXPLANATION: Jakarta adalah ibu kota Indonesia
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapa jumlah hari dalam seminggu?
+A: 5
+B: 6
+C: 7
+D: 8
+ANSWER: C
+EXPLANATION: Seminggu terdiri dari 7 hari
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapa jumlah bulan dalam setahun?
+A: 10
+B: 11
+C: 12
+D: 13
+ANSWER: C
+EXPLANATION: Setahun terdiri dari 12 bulan
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:science]
+QUESTION: Berapa jumlah warna pada pelangi?
+A: 5
+B: 6
+C: 7
+D: 8
+ANSWER: C
+EXPLANATION: Pelangi memiliki 7 warna: merah, jingga, kuning, hijau, biru, nila, ungu
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:geography]
+QUESTION: Di benua mana Indonesia berada?
+A: Afrika
+B: Asia
+C: Eropa
+D: Amerika
+ANSWER: B
+EXPLANATION: Indonesia berada di benua Asia
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapa jumlah kaki pada laba-laba?
+A: 6
+B: 7
+C: 8
+D: 9
+ANSWER: C
+EXPLANATION: Laba-laba memiliki 8 kaki
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:science]
+QUESTION: Apa gas yang kita hirup untuk bernafas?
+A: Hidrogen
+B: Nitrogen
+C: Oksigen
+D: Karbon dioksida
+ANSWER: C
+EXPLANATION: Manusia menghirup oksigen (O2) untuk bernafas
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:geography]
+QUESTION: Pulau terbesar di Indonesia adalah?
+A: Jawa
+B: Sumatra
+C: Kalimantan
+D: Papua
+ANSWER: D
+EXPLANATION: Papua adalah pulau terbesar di Indonesia
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapa jumlah benua di dunia?
+A: 5
+B: 6
+C: 7
+D: 8
+ANSWER: C
+EXPLANATION: Ada 7 benua: Asia, Afrika, Amerika Utara, Amerika Selatan, Antartika, Eropa, Australia
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:science]
+QUESTION: Planet terdekat dengan matahari adalah?
+A: Venus
+B: Merkurius
+C: Bumi
+D: Mars
+ANSWER: B
+EXPLANATION: Merkurius adalah planet terdekat dengan matahari
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapa jumlah pemain dalam satu tim sepak bola?
+A: 9
+B: 10
+C: 11
+D: 12
+ANSWER: C
+EXPLANATION: Satu tim sepak bola terdiri dari 11 pemain
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:geography]
+QUESTION: Negara tetangga Indonesia di sebelah utara adalah?
+A: Australia
+B: Malaysia
+C: India
+D: China
+ANSWER: B
+EXPLANATION: Malaysia adalah negara tetangga Indonesia di sebelah utara
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:science]
+QUESTION: Air mendidih pada suhu berapa derajat Celsius?
+A: 50°C
+B: 75°C
+C: 100°C
+D: 125°C
+ANSWER: C
+EXPLANATION: Air mendidih pada suhu 100 derajat Celsius
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Warna bendera Indonesia adalah?
+A: Biru-Putih
+B: Merah-Putih
+C: Hijau-Putih
+D: Kuning-Merah
+ANSWER: B
+EXPLANATION: Bendera Indonesia berwarna Merah-Putih
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:science]
+QUESTION: Hewan yang dapat terbang adalah?
+A: Kucing
+B: Anjing
+C: Burung
+D: Ikan
+ANSWER: C
+EXPLANATION: Burung adalah hewan yang dapat terbang
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:geography]
+QUESTION: Samudra terluas di dunia adalah?
+A: Samudra Atlantik
+B: Samudra Hindia
+C: Samudra Pasifik
+D: Samudra Arktik
+ANSWER: C
+EXPLANATION: Samudra Pasifik adalah samudra terluas di dunia
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapa jam dalam sehari?
+A: 12
+B: 20
+C: 24
+D: 30
+ANSWER: C
+EXPLANATION: Sehari terdiri dari 24 jam
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:science]
+QUESTION: Hewan yang hidup di air dan darat adalah?
+A: Ikan
+B: Katak
+C: Burung
+D: Kambing
+ANSWER: B
+EXPLANATION: Katak adalah hewan amfibi yang hidup di air dan darat
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:geography]
+QUESTION: Gunung tertinggi di Indonesia adalah?
+A: Gunung Merapi
+B: Gunung Semeru
+C: Gunung Jaya Wijaya
+D: Gunung Bromo
+ANSWER: C
+EXPLANATION: Gunung Jaya Wijaya (Puncak Jaya) adalah gunung tertinggi di Indonesia
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapa detik dalam satu menit?
+A: 30
+B: 45
+C: 60
+D: 90
+ANSWER: C
+EXPLANATION: Satu menit terdiri dari 60 detik
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:science]
+QUESTION: Tumbuhan membuat makanan dengan proses?
+A: Respirasi
+B: Fotosintesis
+C: Transpirasi
+D: Evaporasi
+ANSWER: B
+EXPLANATION: Tumbuhan membuat makanan melalui proses fotosintesis
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapakah jumlah huruf dalam alfabet?
+A: 24
+B: 25
+C: 26
+D: 27
+ANSWER: C
+EXPLANATION: Alfabet terdiri dari 26 huruf
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:geography]
+QUESTION: Negara dengan populasi terbanyak di dunia adalah?
+A: Indonesia
+B: Amerika Serikat
+C: India
+D: China
+ANSWER: D
+EXPLANATION: China memiliki populasi terbanyak di dunia
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:science]
+QUESTION: Apa nama satelit alami bumi?
+A: Mars
+B: Bulan
+C: Venus
+D: Jupiter
+ANSWER: B
+EXPLANATION: Bulan adalah satelit alami bumi
+---
+[CATEGORY:GENERAL]
+[LEVEL:EASY]
+[TYPE:general]
+QUESTION: Berapa menit dalam satu jam?
+A: 30
+B: 45
+C: 60
+D: 90
+ANSWER: C
+EXPLANATION: Satu jam terdiri dari 60 menit
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:history]
+QUESTION: Proklamasi kemerdekaan Indonesia dibacakan pada tanggal?
+A: 17 Agustus 1945
+B: 17 Agustus 1946
+C: 17 Agustus 1944
+D: 17 Agustus 1947
+ANSWER: A
+EXPLANATION: Proklamasi kemerdekaan Indonesia dibacakan pada 17 Agustus 1945
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:history]
+QUESTION: Siapa proklamator kemerdekaan Indonesia?
+A: Jokowi dan Prabowo
+B: Soekarno dan Hatta
+C: Soeharto dan Habibie
+D: Megawati dan SBY
+ANSWER: B
+EXPLANATION: Soekarno dan Mohammad Hatta adalah proklamator kemerdekaan Indonesia
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Berapa jumlah planet dalam tata surya?
+A: 6
+B: 7
+C: 8
+D: 9
+ANSWER: C
+EXPLANATION: Ada 8 planet dalam tata surya (setelah Pluto tidak dianggap planet)
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:geography]
+QUESTION: Danau terbesar di Indonesia adalah?
+A: Danau Toba
+B: Danau Maninjau
+C: Danau Sentani
+D: Danau Poso
+ANSWER: A
+EXPLANATION: Danau Toba adalah danau terbesar di Indonesia
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Proses perubahan air menjadi uap disebut?
+A: Kondensasi
+B: Evaporasi
+C: Presipitasi
+D: Sublimasi
+ANSWER: B
+EXPLANATION: Evaporasi adalah proses perubahan air menjadi uap
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:geography]
+QUESTION: Negara yang dijuluki "Negeri Matahari Terbit" adalah?
+A: China
+B: Korea
+C: Jepang
+D: Thailand
+ANSWER: C
+EXPLANATION: Jepang dijuluki "Negeri Matahari Terbit"
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Organ tubuh manusia yang berfungsi memompa darah adalah?
+A: Paru-paru
+B: Hati
+C: Jantung
+D: Ginjal
+ANSWER: C
+EXPLANATION: Jantung adalah organ yang memompa darah ke seluruh tubuh
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:history]
+QUESTION: Siapa presiden pertama Indonesia?
+A: Soeharto
+B: Soekarno
+C: Habibie
+D: Megawati
+ANSWER: B
+EXPLANATION: Ir. Soekarno adalah presiden pertama Indonesia
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:geography]
+QUESTION: Kota yang dijuluki "Paris van Java" adalah?
+A: Jakarta
+B: Surabaya
+C: Bandung
+D: Yogyakarta
+ANSWER: C
+EXPLANATION: Bandung dijuluki "Paris van Java"
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Hewan terbesar di dunia adalah?
+A: Gajah Afrika
+B: Paus Biru
+C: Hiu Putih
+D: Beruang Kutub
+ANSWER: B
+EXPLANATION: Paus Biru adalah hewan terbesar di dunia
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:general]
+QUESTION: Berapa tahun dalam satu dekade?
+A: 5
+B: 10
+C: 15
+D: 20
+ANSWER: B
+EXPLANATION: Satu dekade adalah 10 tahun
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:geography]
+QUESTION: Selat yang memisahkan Pulau Jawa dan Sumatra adalah?
+A: Selat Bali
+B: Selat Sunda
+C: Selat Makassar
+D: Selat Malaka
+ANSWER: B
+EXPLANATION: Selat Sunda memisahkan Pulau Jawa dan Sumatra
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Rumus kimia air adalah?
+A: CO2
+B: H2O
+C: O2
+D: NaCl
+ANSWER: B
+EXPLANATION: Rumus kimia air adalah H2O (2 atom hidrogen dan 1 atom oksigen)
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:history]
+QUESTION: Perang Dunia II berakhir pada tahun?
+A: 1943
+B: 1944
+C: 1945
+D: 1946
+ANSWER: C
+EXPLANATION: Perang Dunia II berakhir pada tahun 1945
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:geography]
+QUESTION: Negara dengan luas wilayah terbesar di dunia adalah?
+A: Kanada
+B: China
+C: Amerika Serikat
+D: Rusia
+ANSWER: D
+EXPLANATION: Rusia adalah negara dengan luas wilayah terbesar di dunia
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Kecepatan cahaya di ruang hampa adalah?
+A: 100.000 km/s
+B: 200.000 km/s
+C: 300.000 km/s
+D: 400.000 km/s
+ANSWER: C
+EXPLANATION: Kecepatan cahaya di ruang hampa adalah sekitar 300.000 km/s
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:general]
+QUESTION: Berapa tahun dalam satu abad?
+A: 50
+B: 75
+C: 100
+D: 125
+ANSWER: C
+EXPLANATION: Satu abad adalah 100 tahun
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:geography]
+QUESTION: Sungai terpanjang di dunia adalah?
+A: Sungai Amazon
+B: Sungai Nil
+C: Sungai Yangtze
+D: Sungai Mississippi
+ANSWER: B
+EXPLANATION: Sungai Nil adalah sungai terpanjang di dunia
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Lapisan atmosfer yang paling dekat dengan bumi adalah?
+A: Stratosfer
+B: Mesosfer
+C: Troposfer
+D: Termosfer
+ANSWER: C
+EXPLANATION: Troposfer adalah lapisan atmosfer yang paling dekat dengan bumi
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:history]
+QUESTION: Candi Borobudur dibangun pada masa kerajaan?
+A: Majapahit
+B: Sriwijaya
+C: Mataram Kuno
+D: Singasari
+ANSWER: C
+EXPLANATION: Candi Borobudur dibangun pada masa Kerajaan Mataram Kuno
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:geography]
+QUESTION: Ibu kota Australia adalah?
+A: Sydney
+B: Melbourne
+C: Canberra
+D: Perth
+ANSWER: C
+EXPLANATION: Canberra adalah ibu kota Australia
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Logam yang paling ringan adalah?
+A: Aluminium
+B: Titanium
+C: Lithium
+D: Magnesium
+ANSWER: C
+EXPLANATION: Lithium adalah logam paling ringan
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:general]
+QUESTION: Olimpiade modern pertama kali diadakan pada tahun?
+A: 1892
+B: 1894
+C: 1896
+D: 1898
+ANSWER: C
+EXPLANATION: Olimpiade modern pertama kali diadakan pada tahun 1896 di Athena
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:geography]
+QUESTION: Negara yang memiliki menara Eiffel adalah?
+A: Inggris
+B: Jerman
+C: Prancis
+D: Italia
+ANSWER: C
+EXPLANATION: Menara Eiffel berada di Paris, Prancis
+---
+[CATEGORY:GENERAL]
+[LEVEL:MEDIUM]
+[TYPE:science]
+QUESTION: Vitamin yang larut dalam air adalah?
+A: Vitamin A
+B: Vitamin C
+C: Vitamin D
+D: Vitamin E
+ANSWER: B
+EXPLANATION: Vitamin C adalah vitamin yang larut dalam air
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Peristiwa Rengasdengklok terjadi pada tanggal?
+A: 15 Agustus 1945
+B: 16 Agustus 1945
+C: 17 Agustus 1945
+D: 18 Agustus 1945
+ANSWER: B
+EXPLANATION: Peristiwa Rengasdengklok terjadi pada 16 Agustus 1945
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:science]
+QUESTION: Apa nama unsur kimia dengan simbol Au?
+A: Perak
+B: Emas
+C: Tembaga
+D: Besi
+ANSWER: B
+EXPLANATION: Au (Aurum) adalah simbol untuk unsur Emas
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:geography]
+QUESTION: Negara yang tidak memiliki bentuk pemerintahan monarki adalah?
+A: Inggris
+B: Jepang
+C: Indonesia
+D: Thailand
+ANSWER: C
+EXPLANATION: Indonesia adalah negara republik, bukan monarki
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Konferensi Meja Bundar (KMB) diadakan di?
+A: Jakarta
+B: Amsterdam
+C: Den Haag
+D: Rotterdam
+ANSWER: C
+EXPLANATION: Konferensi Meja Bundar diadakan di Den Haag, Belanda
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:science]
+QUESTION: Apa nama teori evolusi yang dikemukakan Charles Darwin?
+A: Teori Big Bang
+B: Teori Relativitas
+C: Teori Seleksi Alam
+D: Teori Quantum
+ANSWER: C
+EXPLANATION: Charles Darwin mengemukakan Teori Seleksi Alam (Natural Selection)
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:geography]
+QUESTION: Zona waktu WIB (Waktu Indonesia Barat) adalah GMT+?
+A: +5
+B: +6
+C: +7
+D: +8
+ANSWER: C
+EXPLANATION: WIB adalah GMT+7
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Agresi Militer Belanda I terjadi pada tahun?
+A: 1945
+B: 1946
+C: 1947
+D: 1948
+ANSWER: C
+EXPLANATION: Agresi Militer Belanda I terjadi pada 21 Juli 1947
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:science]
+QUESTION: Partikel subatomik yang bermuatan negatif adalah?
+A: Proton
+B: Neutron
+C: Elektron
+D: Positron
+ANSWER: C
+EXPLANATION: Elektron adalah partikel subatomik yang bermuatan negatif
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:geography]
+QUESTION: Negara yang terletak di dua benua (Eropa dan Asia) adalah?
+A: Rusia
+B: Turki
+C: Mesir
+D: Semua benar
+ANSWER: D
+EXPLANATION: Rusia, Turki, dan Mesir (jika menghitung Afrika) terletak di dua benua
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Siapa pendiri kerajaan Majapahit?
+A: Ken Arok
+B: Raden Wijaya
+C: Hayam Wuruk
+D: Gajah Mada
+ANSWER: B
+EXPLANATION: Raden Wijaya adalah pendiri Kerajaan Majapahit
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:science]
+QUESTION: Apa nama proses pembelahan sel yang menghasilkan sel kelamin?
+A: Mitosis
+B: Meiosis
+C: Amitosis
+D: Sitokinesis
+ANSWER: B
+EXPLANATION: Meiosis adalah proses pembelahan sel yang menghasilkan sel kelamin
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:geography]
+QUESTION: Gurun terluas di dunia adalah?
+A: Gurun Sahara
+B: Gurun Gobi
+C: Gurun Arabian
+D: Gurun Kalahari
+ANSWER: A
+EXPLANATION: Gurun Sahara adalah gurun terluas di dunia
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Organisasi Budi Utomo didirikan pada tahun?
+A: 1906
+B: 1907
+C: 1908
+D: 1909
+ANSWER: C
+EXPLANATION: Budi Utomo didirikan pada 20 Mei 1908
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:science]
+QUESTION: Apa nama gas rumah kaca utama yang menyebabkan pemanasan global?
+A: Oksigen
+B: Nitrogen
+C: Karbon Dioksida
+D: Hidrogen
+ANSWER: C
+EXPLANATION: Karbon Dioksida (CO2) adalah gas rumah kaca utama penyebab pemanasan global
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:geography]
+QUESTION: Laut terdalam di dunia adalah?
+A: Laut Karibia
+B: Laut Mediterania
+C: Palung Mariana
+D: Laut Merah
+ANSWER: C
+EXPLANATION: Palung Mariana adalah titik terdalam di lautan dunia
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Sumpah Pemuda dikumandangkan pada tanggal?
+A: 28 Oktober 1927
+B: 28 Oktober 1928
+C: 28 Oktober 1929
+D: 28 Oktober 1930
+ANSWER: B
+EXPLANATION: Sumpah Pemuda dikumandangkan pada 28 Oktober 1928
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:science]
+QUESTION: Apa nama zat yang mengatur pertumbuhan tumbuhan?
+A: Antibodi
+B: Enzim
+C: Hormon
+D: Vitamin
+ANSWER: C
+EXPLANATION: Hormon (seperti auksin) mengatur pertumbuhan tumbuhan
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:geography]
+QUESTION: Berapa jumlah negara anggota ASEAN?
+A: 8
+B: 9
+C: 10
+D: 11
+ANSWER: C
+EXPLANATION: ASEAN memiliki 10 negara anggota
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Perang Padri terjadi di daerah?
+A: Jawa
+B: Sulawesi
+C: Sumatra Barat
+D: Kalimantan
+ANSWER: C
+EXPLANATION: Perang Padri terjadi di Sumatra Barat (1803-1838)
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:science]
+QUESTION: Berapa jumlah tulang pada tubuh manusia dewasa?
+A: 186
+B: 196
+C: 206
+D: 216
+ANSWER: C
+EXPLANATION: Tubuh manusia dewasa memiliki 206 tulang
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:geography]
+QUESTION: Air terjun tertinggi di dunia adalah?
+A: Niagara
+B: Victoria
+C: Angel Falls
+D: Iguazu
+ANSWER: C
+EXPLANATION: Angel Falls di Venezuela adalah air terjun tertinggi di dunia
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Peristiwa G30S/PKI terjadi pada tahun?
+A: 1963
+B: 1964
+C: 1965
+D: 1966
+ANSWER: C
+EXPLANATION: G30S/PKI terjadi pada 30 September 1965
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:science]
+QUESTION: Apa nama lapisan bumi yang berada di antara kerak dan inti?
+A: Litosfer
+B: Atmosfer
+C: Mantel
+D: Hidrosfer
+ANSWER: C
+EXPLANATION: Mantel adalah lapisan bumi antara kerak dan inti
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:geography]
+QUESTION: Negara yang tidak pernah dijajah adalah?
+A: India
+B: Thailand
+C: Vietnam
+D: Myanmar
+ANSWER: B
+EXPLANATION: Thailand adalah salah satu negara Asia yang tidak pernah dijajah
+---
+[CATEGORY:GENERAL]
+[LEVEL:HARD]
+[TYPE:history]
+QUESTION: Siapa perumus Pancasila?
+A: Mohammad Hatta
+B: Soekarno
+C: Soepomo
+D: Muhammad Yamin
+ANSWER: B
+EXPLANATION: Ir. Soekarno adalah perumus Pancasila (disampaikan 1 Juni 1945)
+---
